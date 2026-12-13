@@ -16,6 +16,7 @@ const { frontmatter } = Astro.props;
   sections={frontmatter.sections}
   showHeader={false}
   hamburgerNav={false}
+  entity={{ type: "Person", name: "Pavel Šimerda", url: "https://simerda.eu", image: "/pavel-simerda.jpg" }}
 >
   <slot />
 </Base>
