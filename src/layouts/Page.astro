@@ -16,7 +16,7 @@ const { frontmatter } = Astro.props;
   sections={frontmatter.sections}
   showHeader={false}
   hamburgerNav={false}
-  entity={{ type: "Person", name: "Pavel Šimerda", url: "https://simerda.eu", image: "/pavel-simerda.jpg" }}
+  entity={{ type: "Person", name: "Pavel Šimerda", url: "https://simerda.eu", image: "/pavel-simerda.jpg", sameAs: ["https://fedoraproject.org/wiki/User:Pavlix", "https://d3s.mff.cuni.cz/people/pavelsimerda/", "https://eduskills.cz/tym/grumpy/"] }}
 >
   <slot />
 </Base>
